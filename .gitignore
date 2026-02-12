@@ -1,0 +1,5 @@
+*.uvprojx
+*.uvoptx
+*.conta
+RTE/
+DebugConfig/
